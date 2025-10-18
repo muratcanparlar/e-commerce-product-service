@@ -1,0 +1,53 @@
+## Build artifacts
+bin/
+obj/
+out/
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Visual Studio Code
+.vscode/
+
+## Rider
+.idea/
+
+## ASP.NET Core secrets
+secrets.json
+
+## Logs
+*.log
+
+## NuGet packages
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+## Entity Framework
+Migrations/
+
+## Configuration
+appsettings.*.json
+appsettings.Development.json
+appsettings.Local.json
+
+## Environment files
+.env
+
+## Publish output
+publish/
+wwwroot/
+
+## Test results
+TestResults/
+*.trx
+
+## Others
+*.DS_Store
+Thumbs.db
+
+.vs/
