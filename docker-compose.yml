@@ -1,0 +1,11 @@
+services:
+  productservice.postgres:
+    image: postgres:17.2 # or latest
+    environment:
+      POSTGRES_DB: productservice
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    volumes:
+      - ./containers/postgres_data:/var/postgresql/data
+    ports:
+      - 5432:5432
