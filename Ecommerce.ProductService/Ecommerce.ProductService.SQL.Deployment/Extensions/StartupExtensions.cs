@@ -1,6 +1,6 @@
-﻿using DbUp;
+﻿using System.Reflection;
+using DbUp;
 using Microsoft.Extensions.Configuration;
-using System.Reflection;
 
 namespace Ecommerce.ProductService.SQL.Deployment.Extensions;
 
@@ -13,7 +13,7 @@ public static class StartupExtensions
                .AddJsonFile($"appsettings.{Environment.GetEnvironmentVariable("ASPNETCORE_ENVIRONMENT")}.json", optional: true)
                .AddEnvironmentVariables();
 
-        var environment = Environment.GetEnvironmentVariable("ASPNETCORE_ENVIRONMENT") ?? "Local";
+        string environment = Environment.GetEnvironmentVariable("ASPNETCORE_ENVIRONMENT") ?? "Local";
 
         if (environment == "Local")
         {

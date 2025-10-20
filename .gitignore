@@ -51,3 +51,5 @@ TestResults/
 Thumbs.db
 
 .vs/
+
+.containers
