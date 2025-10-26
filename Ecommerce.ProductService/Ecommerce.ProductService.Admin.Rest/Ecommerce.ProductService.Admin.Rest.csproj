@@ -19,6 +19,12 @@
     <PackageReference Include="Swashbuckle.AspNetCore" />
     <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" />
     <PackageReference Include="Npgsql.OpenTelemetry" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Ecommerce.ProductService.Application\Ecommerce.ProductService.Application.csproj" />
+    <ProjectReference Include="..\Ecommerce.ProductService.Infrastructure\Ecommerce.ProductService.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>
