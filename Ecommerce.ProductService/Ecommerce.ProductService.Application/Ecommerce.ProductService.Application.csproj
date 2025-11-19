@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MediatR" />
+    <PackageReference Include="Microsoft.AspNetCore.OData" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Ecommerce.ProductService.Admin.Rest.Contracts\Ecommerce.ProductService.Admin.Rest.Contracts.csproj" />
+    <ProjectReference Include="..\Ecommerce.ProductService.Domain\Ecommerce.ProductService.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Categories\Queries\GetCategory\" />
+    <Folder Include="Categories\Queries\GetCategories\" />
+  </ItemGroup>
+
+</Project>
