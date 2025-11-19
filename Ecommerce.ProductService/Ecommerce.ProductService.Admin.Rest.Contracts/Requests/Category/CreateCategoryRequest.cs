@@ -1,0 +1,7 @@
+﻿namespace Ecommerce.ProductService.Admin.Rest.Contracts.Requests.Category;
+public class CreateCategoryRequest
+{
+    public string Name { get; set; }
+    public string Slug { get; set; }
+
+}
