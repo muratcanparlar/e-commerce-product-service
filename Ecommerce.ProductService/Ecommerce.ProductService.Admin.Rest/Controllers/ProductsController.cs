@@ -54,6 +54,7 @@ public class ProductsController : ControllerBase
     {
         _logger.LogInformation("Creating product");
         var productId = await _mediator.Send(new CreateProductCommand(createProductRequest));
+        _logger.LogInformation("Product created");
         return CreatedAtAction(nameof(GetProduct), new { id = productId }, null);
     }
 

@@ -51,5 +51,4 @@ TestResults/
 Thumbs.db
 
 .vs/
-
-.containers
+/Ecommerce.ProductService/.containers/seq_data

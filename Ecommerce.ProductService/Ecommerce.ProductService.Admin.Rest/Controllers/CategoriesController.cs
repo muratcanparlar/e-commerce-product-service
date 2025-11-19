@@ -1,4 +1,5 @@
 ﻿using Ecommerce.ProductService.Admin.Rest.Contracts.Requests.Category;
+using Ecommerce.ProductService.Application.Categories.Commands.CreateCategories;
 using MediatR;
 using Microsoft.AspNetCore.Mvc;
 
@@ -24,10 +25,22 @@ public class CategoriesController : ControllerBase
         return Ok();
     }
 
-    [HttpPost]
-    public IActionResult Create([FromBody] CreateCategoryRequest request)
+    [HttpGet("id")]
+    public IActionResult GetCategory(int id)
     {
-        _logger.LogInformation("Inserted new category");
+        _logger.LogInformation("Fetching categories");
         return Ok();
+    }
+
+    [HttpPost]
+    public async Task<IActionResult> Create([FromBody] CreateCategoryRequest request)
+    {
+        _logger.LogInformation("Creating Category");
+
+        var categoryId = await _mediator.Send(new CreateCategoryCommand(request));
+
+        _logger.LogInformation("Category created");
+
+        return CreatedAtAction(nameof(GetCategory), new { id = categoryId }, null);
     }
 }
