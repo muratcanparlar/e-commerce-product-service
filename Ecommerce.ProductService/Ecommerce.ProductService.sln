@@ -25,6 +25,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ecommerce.ProductService.In
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ecommerce.ProductService.Application", "Ecommerce.ProductService.Application\Ecommerce.ProductService.Application.csproj", "{569F37C6-E1A2-4F99-98B9-2C9A81310D67}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ecommerce.ProductService.Admin.Rest.Contracts", "Ecommerce.ProductService.Admin.Rest.Contracts\Ecommerce.ProductService.Admin.Rest.Contracts.csproj", "{1F42B13D-1287-455A-96AB-0C4FAD14D535}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -59,6 +61,10 @@ Global
 		{569F37C6-E1A2-4F99-98B9-2C9A81310D67}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{569F37C6-E1A2-4F99-98B9-2C9A81310D67}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{569F37C6-E1A2-4F99-98B9-2C9A81310D67}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F42B13D-1287-455A-96AB-0C4FAD14D535}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F42B13D-1287-455A-96AB-0C4FAD14D535}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F42B13D-1287-455A-96AB-0C4FAD14D535}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F42B13D-1287-455A-96AB-0C4FAD14D535}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -70,6 +76,7 @@ Global
 		{A11DFD9D-66CF-2FDC-01F8-73F409F5FFF1} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{1F41B5C0-4AF7-0732-3E01-74F700E22936} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{569F37C6-E1A2-4F99-98B9-2C9A81310D67} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{1F42B13D-1287-455A-96AB-0C4FAD14D535} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {22A9692F-0D57-4A39-AD10-240992F4A72A}

@@ -12,7 +12,7 @@ CREATE TABLE "public"."Products" (
     "created_date" TIMESTAMP(6) without time zone Not Null,
     "created_by"  VARCHAR(50) NOT NULL,
     "updated_date" TIMESTAMP(6) without time zone Not Null,
-    "updated_by" VARCHAR(50) NOT NULL,
+    "updated_by" VARCHAR(50),
     "category_slug" VARCHAR(50) NOT NULL,
 
     CONSTRAINT "Product_pkey" PRIMARY KEY ("id")
