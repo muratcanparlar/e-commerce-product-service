@@ -22,7 +22,7 @@ public class CreateProductRequest
     public List<string> Colors { get; set; } = new();
 
     [Required]
-    public List<string> Images { get; set; }
+    public Dictionary<string, string> Images { get; set; }
 
     [Required]
     public string CategorySlug { get; set; } = string.Empty;

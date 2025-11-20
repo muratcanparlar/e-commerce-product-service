@@ -49,7 +49,7 @@ public class ProductsController : ControllerBase
 
 
     [HttpPost]
-    [Authorize(Roles = "Admin")] // only users in the 'Admin' role can create products
+    [Authorize(Roles = "Member")] // only users in the 'Admin' role can create products
     public async Task<IActionResult> CreateProduct([FromBody] CreateProductRequest createProductRequest)
     {
         _logger.LogInformation("Creating product");

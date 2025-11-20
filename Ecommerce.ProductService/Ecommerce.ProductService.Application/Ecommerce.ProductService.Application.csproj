@@ -17,9 +17,4 @@
     <ProjectReference Include="..\Ecommerce.ProductService.Domain\Ecommerce.ProductService.Domain.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Categories\Queries\GetCategory\" />
-    <Folder Include="Categories\Queries\GetCategories\" />
-  </ItemGroup>
-
 </Project>

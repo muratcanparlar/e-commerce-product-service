@@ -1,5 +1,6 @@
 ﻿using Ecommerce.ProductService.Admin.Rest.Contracts.Requests.Category;
 using Ecommerce.ProductService.Application.Categories.Commands.CreateCategories;
+using Ecommerce.ProductService.Application.Categories.Queries.GetCategories;
 using MediatR;
 using Microsoft.AspNetCore.Mvc;
 
@@ -19,10 +20,11 @@ public class CategoriesController : ControllerBase
     }
 
     [HttpGet]
-    public IActionResult GetCategories()
+    public async Task<IActionResult> GetCategories()
     {
         _logger.LogInformation("Fetching categories");
-        return Ok();
+        var categories = await _mediator.Send(new GetCategoriesQuery());
+        return Ok(categories);
     }
 
     [HttpGet("id")]
